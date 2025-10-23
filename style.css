@@ -1,0 +1,116 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background: #1a1a2e;
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    width: 800px;
+    border: 2px solid #4cc9f0;
+    border-radius: 10px;
+    padding: 20px;
+    background: #16213e;
+    box-shadow: 0 0 20px rgba(76, 201, 240, 0.3);
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #4cc9f0;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+}
+
+#startBtn {
+    padding: 10px 20px;
+    background: #4cc9f0;
+    border: none;
+    border-radius: 5px;
+    color: #16213e;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#startBtn:hover {
+    background: #2fa8d5;
+}
+
+.game-area {
+    position: relative;
+    height: 400px;
+    background: #0f3460;
+    border: 1px solid #4cc9f0;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.enemy {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: #e94560;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s;
+    /* Анимация движения с разной скоростью будет задана через JS */
+}
+
+.enemy:hover {
+    transform: scale(1.1);
+}
+
+.enemy.hit {
+    background: #f0a500;
+    transform: scale(0.8);
+}
+
+.shop {
+    border-top: 1px solid #4cc9f0;
+    padding-top: 15px;
+}
+
+.upgrade-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #2fa8d5;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.upgrade-btn:hover:not(:disabled) {
+    background: #4cc9f0;
+}
+
+.upgrade-btn:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+h3 {
+    margin-top: 0;
+    color: #4cc9f0;
+}

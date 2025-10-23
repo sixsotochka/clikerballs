@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кликер-Защитник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <div class="stats">
+                <div>Очки: <span id="score">0</span></div>
+                <div>Жизни: <span id="lives">10</span></div>
+            </div>
+            <button id="startBtn">Начать игру</button>
+        </header>
+
+        <main class="game-area" id="gameArea">
+            <!-- Враги будут появляться здесь динамически -->
+        </main>
+
+        <aside class="shop" id="shop">
+            <h3>Магазин улучшений</h3>
+            <button class="upgrade-btn" data-upgrade="clickPower" data-cost="10">
+                Усиление клика (+1 урон) | Цена: 10
+            </button>
+            <button class="upgrade-btn" data-upgrade="autoClick" data-cost="30">
+                Автоклик (1/сек) | Цена: 30
+            </button>
+            <button class="upgrade-btn" data-upgrade="enemySlow" data-cost="50">
+                Замедление врагов (x0.8) | Цена: 50
+            </button>
+        </aside>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
